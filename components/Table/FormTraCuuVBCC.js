@@ -208,8 +208,8 @@ const FormTraCuuVBCC = (props) => {
                     gap: "7.23px",
                     width: "200px",
                     height: "40px",
-                    background: "#BC2826",
-                    borderColor: "#BC2826",
+                    background: "#006AE9",
+                    borderColor: "#006AE9",
                     borderRadius: "4px",
                     fontSize: "15px",
                   }}

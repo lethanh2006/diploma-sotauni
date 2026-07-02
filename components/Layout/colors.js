@@ -8,13 +8,13 @@ const colors = {
   inactiveField: '#f2f2f2', // 5
   inactiveButton: '#b7dbdd', // 6
   inactiveIcon: '#EBEBEB', // 7
-  primary: '#eb4d4b', // 8
-  primaryHover: '#eb4d4b', // 9
+  primary: '#006AE9', // 8
+  primaryHover: '#006AE9', // 9
   secondary: '#ff5b60', // 10
   secondaryHover: '#FF282F', // 11
   yellow: '#fdb32a', // 12
   yellowHover: '#F29E02', // 13
-  primaryBoxShadow: '0px 8px 20px -6px rgba(235,77,75,0.6)',
+  primaryBoxShadow: '0px 8px 20px -6px rgba(0, 106, 233, 0.6)',
 };
 
 export default colors;

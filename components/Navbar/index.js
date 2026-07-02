@@ -4,7 +4,7 @@
 import { useRouter } from "next/router";
 import { Button, Col, Drawer, Icon, Menu, Row, Dropdown } from "antd";
 // import { MENU_ITEMS_MOBILE } from 'common/src/data/Hosting/data';
-import LogoImage from "assets/image/hosting/ptit-logo.png";
+import LogoImage from "assets/image/hosting/sota-logo.png";
 import axios from "axios";
 import Box from "components/Box";
 import ScrollSpyMenu from "components/ScrollSpyMenu";
@@ -26,7 +26,7 @@ export const AWrapper = styled.a`
   height: 80px !important;
   padding: 10px 20px !important;
   &:hover {
-    color: #eb4d4b !important;
+    color: #006AE9 !important;
     background-color: yellow !important;
   }
 `;
@@ -39,7 +39,7 @@ export const ItemAntd = styled(Item)`
     color: rgb(52, 61, 72);
   }
   &:hover a::before {
-    color: #ff3d3b !important; /* border-bottom: 1.5px solid #FF3D3B; */
+    color: #006AE9 !important; /* border-bottom: 1.5px solid #006AE9; */
     content: "";
   }
 `;
@@ -210,7 +210,7 @@ const Navbar = ({ navbarStyle, logoStyle, button, row, menuWrapper }) => {
     },
     {
       label: t("menu.admission"),
-      path: "https://tuyensinh.ptit.edu.vn/",
+      path: "https://tuyensinh.sota.edu.vn/",
       offset: "70",
       redirect: true,
       submenu: [
@@ -218,7 +218,7 @@ const Navbar = ({ navbarStyle, logoStyle, button, row, menuWrapper }) => {
           {/* <Link href="/vanbangchungchi"> */}
           <a
             style={{ fontSize: isDesktop ? 14 : 18 }}
-            onClick={() => window.open("https://tuyensinh.ptit.edu.vn/")}
+            onClick={() => window.open("https://tuyensinh.sota.edu.vn/")}
           >
             {t("menu.admission_news")}
           </a>
@@ -229,7 +229,7 @@ const Navbar = ({ navbarStyle, logoStyle, button, row, menuWrapper }) => {
           <Link href="/chungchi">
             <a
               style={{ fontSize: isDesktop ? 14 : 18 }}
-              onClick={() => window.open("https://tuyensinh.ptit.edu.vn/")}
+              onClick={() => window.open("https://tuyensinh.sota.edu.vn/")}
             >
               {t("menu.admission_scheme")}
             </a>
@@ -253,7 +253,7 @@ const Navbar = ({ navbarStyle, logoStyle, button, row, menuWrapper }) => {
           {/* <Link href="/vanbangchungchi"> */}
           <a
             style={{ fontSize: isDesktop ? 14 : 18 }}
-            onClick={() => window.open("https://tracuuvanbang.ptit.edu.vn/")}
+            onClick={() => window.open("https://tracuuvanbang.sota.edu.vn/")}
           >
             {t("menu.lookup_diploma")}
           </a>
@@ -276,7 +276,7 @@ const Navbar = ({ navbarStyle, logoStyle, button, row, menuWrapper }) => {
     },
   ];
 
-  const handleClick = () => {};
+  const handleClick = () => { };
 
   const closeDrawer = () => {
     setShowDrawer(false);
@@ -290,7 +290,7 @@ const Navbar = ({ navbarStyle, logoStyle, button, row, menuWrapper }) => {
     <header>
       <div
         style={{
-          backgroundColor: "#b9191c",
+          backgroundColor: "#006AE9",
           color: "white",
           padding: "8px 0",
           fontSize: "12px",
@@ -306,7 +306,7 @@ const Navbar = ({ navbarStyle, logoStyle, button, row, menuWrapper }) => {
           >
             <div style={{ display: "flex", alignItems: "center", gap: "4px" }}>
               <a
-                href="https://ptit.edu.vn"
+                href="https://sota.edu.vn"
                 target="_blank"
                 rel="noreferrer"
                 style={{
@@ -393,7 +393,7 @@ const Navbar = ({ navbarStyle, logoStyle, button, row, menuWrapper }) => {
               >
                 <div
                   style={{
-                    color: "#b9191c",
+                    color: "#006AE9",
                     fontSize: "clamp(11px, 2.6vw, 14px)",
                     fontWeight: "600",
                     textAlign: "center",
@@ -426,7 +426,7 @@ const Navbar = ({ navbarStyle, logoStyle, button, row, menuWrapper }) => {
     <header>
       <div
         style={{
-          backgroundColor: "#b9191c",
+          backgroundColor: "#006AE9",
           color: "white",
           padding: "12px 40px",
           fontSize: "14px",
@@ -456,7 +456,7 @@ const Navbar = ({ navbarStyle, logoStyle, button, row, menuWrapper }) => {
               </svg>
 
               <a
-                href="https://daotao.ptit.edu.vn"
+                href="https://daotao.sota.edu.vn"
                 target="_blank"
                 rel="noreferrer"
                 style={{
@@ -516,8 +516,8 @@ const Navbar = ({ navbarStyle, logoStyle, button, row, menuWrapper }) => {
                 <a style={{ display: "flex", alignItems: "center" }}>
                   <Image
                     style={{
-                      width: "44.33px",
-                      height: "54px",
+                      width: "82px",
+                      height: "100px",
                       objectFit: "contain",
                     }}
                     src={LogoImage}
@@ -536,7 +536,7 @@ const Navbar = ({ navbarStyle, logoStyle, button, row, menuWrapper }) => {
             >
               <div
                 style={{
-                  color: "#b9191c",
+                  color: "#006AE9",
                   fontSize: "clamp(12px, 2vw, 15px)",
                   fontWeight: "600",
                   marginBottom: "4px",

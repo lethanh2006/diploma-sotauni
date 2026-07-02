@@ -17,7 +17,7 @@ import { hostingTheme } from "./hosting";
 import { ContentWrapper, GlobalStyle } from "./hosting.style";
 
 const name = "TomCatJS";
-export const siteTitle = "Tuyển sinh PTIT";
+export const siteTitle = "Tuyển sinh SotaUni";
 
 
 export default function Layout({ children, home }) {
@@ -36,16 +36,16 @@ export default function Layout({ children, home }) {
         <link rel="prefetch" href="/favicon.ico" />
         <link rel="prefetch" href="/assets/image/hosting/logo.png" />
         <link rel="prerender" href="https://daotao.aisenote.com/" />
-        <link rel="prerender" href="https://tuyensinh.ptit.edu.vn/" />
+        <link rel="prerender" href="https://tuyensinh.sota.edu.vn/" />
         <link />
         <title>
-          HỌC VIỆN CÔNG NGHỆ BƯU CHÍNH VIỄN THÔNG, CỔNG THÔNG TIN PHÒNG ĐÀO TẠO
+          TRƯỜNG ĐẠI HỌC SOTA, CỔNG THÔNG TIN PHÒNG ĐÀO TẠO
         </title>
         <meta
           name="Description"
-          content="HỌC VIỆN CÔNG NGHỆ BƯU CHÍNH VIỄN THÔNG, CỔNG THÔNG TIN PHÒNG ĐÀO TẠO"
+          content="TRƯỜNG ĐẠI HỌC SOTA, CỔNG THÔNG TIN PHÒNG ĐÀO TẠO"
         />
-        <meta name="theme-color" content="#eb4d4b" />
+        <meta name="theme-color" content="#006AE9" />
         <link
           href="https://fonts.googleapis.com/css?family=Roboto:300,400,400i,500,500i,700,900|Open+Sans:400,400i,600,700"
           // rel="Prefetch"
@@ -54,7 +54,7 @@ export default function Layout({ children, home }) {
         />
         <meta
           name="description"
-          content="HỌC VIỆN CÔNG NGHỆ BƯU CHÍNH VIỄN THÔNG CỔNG THÔNG TIN ĐÀO TẠO"
+          content="TRƯỜNG ĐẠI HỌC SOTA CỔNG THÔNG TIN ĐÀO TẠO"
         />
         <meta property="og:image" content={logo} />
         <meta name="og:title" content={siteTitle} />
@@ -81,7 +81,7 @@ export default function Layout({ children, home }) {
                 style={{
                   float: "right",
                   margin: 20,
-                  backgroundColor: "#D10000",
+                  backgroundColor: "#006AE9",
                   borderRadius: "40%",
                 }}
                 onClick={scrollToTop}

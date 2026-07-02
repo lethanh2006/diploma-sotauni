@@ -1,7 +1,7 @@
 import { Col, Row } from "antd";
 import React from "react";
 import Box from "components/Box";
-import LogoImage from "assets/image/hosting/ptit-logo.png";
+import LogoImage from "assets/image/hosting/sota-logo.png";
 import BgImage from "assets/image/hosting/bg-footer.png";
 import Container from "components/UI/Container";
 import { Image, FooterWhiteLink } from "./index.style";
@@ -10,27 +10,27 @@ import { useTranslation } from "components/Utils/useTranslation";
 const GlobalFooter = () => {
   const { t } = useTranslation();
   return (
-    <Box 
-      style={{ 
-        background: `linear-gradient(rgba(159, 17, 17, 0.95), rgba(159, 17, 17, 0.95)), url(${BgImage})`,
+    <Box
+      style={{
+        background: `linear-gradient(rgba(0, 106, 233, 0.95), rgba(0, 106, 233, 0.95)), url(${BgImage})`,
         backgroundSize: 'cover',
         backgroundPosition: 'center',
         backgroundRepeat: 'no-repeat',
-        color: "#ffffff", 
-        paddingTop: '40px', 
+        color: "#ffffff",
+        paddingTop: '40px',
         paddingBottom: '0px',
-        fontFamily: "Roboto, sans-serif" 
+        fontFamily: "Roboto, sans-serif"
       }}
     >
       <Container>
         <div style={{ width: '100%' }}>
           <Row type="flex" justify="space-between" align="middle" style={{ paddingBottom: '30px', borderBottom: '1px solid rgba(255,255,255,0.3)' }}>
             <Col xs={24} md={18} style={{ display: 'flex', alignItems: 'center', marginBottom: '15px' }}>
-              <div style={{ position: 'relative', width: '65.67px', height: '80px', flexShrink: 0, marginRight: '20px' }}>
-                <Image 
-                  style={{ position: 'absolute', left: '0px', top: '0px', width: '65.67px', height: '80px', objectFit: 'contain', filter: 'brightness(0) invert(1)' }} 
-                  src={LogoImage} 
-                  alt="logo" 
+              <div style={{ position: 'relative', width: '100px', height: '122px', flexShrink: 0, marginRight: '20px' }}>
+                <Image
+                  style={{ position: 'absolute', left: '0px', top: '0px', width: '100px', height: '122px', objectFit: 'contain', filter: 'brightness(0) invert(1)' }}
+                  src={LogoImage}
+                  alt="logo"
                 />
               </div>
               <div>
@@ -45,10 +45,10 @@ const GlobalFooter = () => {
 
             <Col xs={24} md={6} style={{ display: 'flex', justifyContent: 'flex-end', gap: '15px' }}>
               <a href="https://www.facebook.com/ptittuyensinh/" target="_blank" rel="noreferrer" style={{ width: '40px', height: '40px', backgroundColor: 'rgba(255,255,255,0.15)', borderRadius: '50%', display: 'flex', justifyContent: 'center', alignItems: 'center', cursor: 'pointer', transition: 'all 0.3s' }}>
-                <svg width="18" height="18" fill="white" viewBox="0 0 320 512"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"/></svg>
+                <svg width="18" height="18" fill="white" viewBox="0 0 320 512"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z" /></svg>
               </a>
               <a href="https://www.youtube.com/@pchannels" target="_blank" rel="noreferrer" style={{ width: '40px', height: '40px', backgroundColor: 'rgba(255,255,255,0.15)', borderRadius: '50%', display: 'flex', justifyContent: 'center', alignItems: 'center', cursor: 'pointer', transition: 'all 0.3s' }}>
-                <svg width="20" height="20" fill="white" viewBox="0 0 576 512"><path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"/></svg>
+                <svg width="20" height="20" fill="white" viewBox="0 0 576 512"><path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z" /></svg>
               </a>
             </Col>
           </Row>
@@ -72,9 +72,9 @@ const GlobalFooter = () => {
             <Col xs={24} md={8}>
               <div style={{ marginBottom: '25px' }}>
                 <div style={{ color: 'rgba(255,255,255,0.7)', fontSize: '15px', marginBottom: '8px' }}>{t("footer.hq_label")}</div>
-                <FooterWhiteLink 
-                  href="https://maps.app.goo.gl/im73dbP78xfvBoso7" 
-                  target="_blank" 
+                <FooterWhiteLink
+                  href="https://maps.app.goo.gl/im73dbP78xfvBoso7"
+                  target="_blank"
                   rel="noreferrer"
                   style={{ fontSize: '16px' }}
                 >
@@ -83,9 +83,9 @@ const GlobalFooter = () => {
               </div>
               <div>
                 <div style={{ color: 'rgba(255,255,255,0.7)', fontSize: '15px', marginBottom: '8px' }}>{t("footer.hn_campus_label")}</div>
-                <FooterWhiteLink 
-                  href="https://maps.app.goo.gl/rpS4LiC4TdxDSgJB6" 
-                  target="_blank" 
+                <FooterWhiteLink
+                  href="https://maps.app.goo.gl/rpS4LiC4TdxDSgJB6"
+                  target="_blank"
                   rel="noreferrer"
                   style={{ fontSize: '16px' }}
                 >
@@ -97,9 +97,9 @@ const GlobalFooter = () => {
             <Col xs={24} md={8}>
               <div style={{ marginBottom: '25px' }}>
                 <div style={{ color: 'rgba(255,255,255,0.7)', fontSize: '15px', marginBottom: '8px' }}>{t("footer.hcm_hq_label")}</div>
-                <FooterWhiteLink 
-                  href="https://maps.app.goo.gl/trMaCQiJFze2yviJ8" 
-                  target="_blank" 
+                <FooterWhiteLink
+                  href="https://maps.app.goo.gl/trMaCQiJFze2yviJ8"
+                  target="_blank"
                   rel="noreferrer"
                   style={{ fontSize: '16px' }}
                 >
@@ -108,9 +108,9 @@ const GlobalFooter = () => {
               </div>
               <div>
                 <div style={{ color: 'rgba(255,255,255,0.7)', fontSize: '15px', marginBottom: '8px' }}>{t("footer.hcm_campus_label")}</div>
-                <FooterWhiteLink 
-                  href="https://maps.app.goo.gl/BW6qjK2kpP8yyUAz6" 
-                  target="_blank" 
+                <FooterWhiteLink
+                  href="https://maps.app.goo.gl/BW6qjK2kpP8yyUAz6"
+                  target="_blank"
                   rel="noreferrer"
                   style={{ fontSize: '16px' }}
                 >
@@ -120,7 +120,7 @@ const GlobalFooter = () => {
             </Col>
           </Row>
 
-          <Row style={{ paddingTop: '30px', paddingBottom: '30px'}}>
+          {/* <Row style={{ paddingTop: '30px', paddingBottom: '30px' }}>
             <Col span={24}>
               <div style={{ textTransform: 'uppercase', color: 'rgba(255,255,255,0.7)', marginBottom: '20px', fontSize: '15px' }}>
                 {t("footer.quick_links")}
@@ -150,11 +150,11 @@ const GlobalFooter = () => {
                 </Col>
               </Row>
             </Col>
-          </Row>
+          </Row> */}
         </div>
       </Container>
 
-      <div style={{ backgroundColor: "#941A1A", padding: "24px 0", marginTop: "20px" }}>
+      <div style={{ backgroundColor: "#0050B3", padding: "24px 0", marginTop: "20px" }}>
         <Container>
           <Row>
             <Col span={24} style={{ textAlign: "center", color: "rgba(255,255,255,0.6)", fontSize: '13px' }}>

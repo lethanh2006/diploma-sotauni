@@ -66,9 +66,9 @@ const SectionWrapper = styled.section`
       .rc-tabs-tab {
         font-size: 18px;
         width: 277px;
-        border: solid 1px #c01718;
+        border: solid 1px #006AE9;
         background-color: #ffff;
-        color: #c01718;
+        color: #006AE9;
         font-weight: 400;
         min-width: 230px;
         padding: 8px 8px;
@@ -77,7 +77,7 @@ const SectionWrapper = styled.section`
         margin-right: 0;
         transition: 0.25s ease-in-out;
         &:hover {
-          color: #ff4362;
+          color: #005BC7;
         }
         &:after {
           content: "";
@@ -99,7 +99,7 @@ const SectionWrapper = styled.section`
         }
         &.rc-tabs-tab-active {
           color: #ffff;
-          background-color: #c01718;
+          background-color: #006AE9;
 
           &:after {
             color: #ffff;
@@ -150,7 +150,7 @@ const SectionWrapper = styled.section`
   .rc-tabs-tab-prev-icon,
   .rc-tabs-tab-next-icon {
     font-size: 20px;
-    color: #ff4362;
+    color: #006AE9;
     line-height: 1;
     display: block;
   }

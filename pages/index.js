@@ -41,7 +41,7 @@ const VBChungChi = ({
                 fontSize: "clamp(22px, 6.4vw, 42px)",
                 lineHeight: "135%",
                 letterSpacing: "0.03em",
-                color: "#BC2626",
+                color: "#006AE9",
               }}
             >
               {t("index.question")}
