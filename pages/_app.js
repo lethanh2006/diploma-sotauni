@@ -5,6 +5,7 @@ import 'antd/dist/antd.css';
 import Layout from 'components/Layout/Layout';
 import { DefaultSeo } from 'next-seo';
 import { LanguageProvider } from 'components/Utils/useTranslation';
+import metadata from "assets/image/hosting/metadata.png";
 
 export default ({ Component, pageProps }) => (
   <LanguageProvider>
@@ -20,7 +21,7 @@ export default ({ Component, pageProps }) => (
           site_name: 'TRƯỜNG ĐẠI HỌC SOTAUNI CỔNG THÔNG TIN ĐÀO TẠO',
           images: [
             {
-              url: 'https://portal.ptit.edu.vn/wp-content/uploads/2019/01/1-10.jpg',
+              url: metadata,
               width: 800,
               height: 600,
               alt: 'Banner',
