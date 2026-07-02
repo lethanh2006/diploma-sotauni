@@ -26,9 +26,9 @@ const GlobalFooter = () => {
         <div style={{ width: '100%' }}>
           <Row type="flex" justify="space-between" align="middle" style={{ paddingBottom: '30px', borderBottom: '1px solid rgba(255,255,255,0.3)' }}>
             <Col xs={24} md={18} style={{ display: 'flex', alignItems: 'center', marginBottom: '15px' }}>
-              <div style={{ position: 'relative', width: '100px', height: '122px', flexShrink: 0, marginRight: '20px' }}>
+              <div style={{ position: 'relative', width: '80px', height: '98px', flexShrink: 0, marginRight: '20px' }}>
                 <Image
-                  style={{ position: 'absolute', left: '0px', top: '0px', width: '100px', height: '122px', objectFit: 'contain', filter: 'brightness(0) invert(1)' }}
+                  style={{ position: 'absolute', left: '0px', top: '0px', width: '80px', height: '98px', objectFit: 'contain', filter: 'brightness(0) invert(1)' }}
                   src={LogoImage}
                   alt="logo"
                 />

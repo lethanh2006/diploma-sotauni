@@ -39,11 +39,11 @@ export default function Layout({ children, home }) {
         <link rel="prerender" href="https://tuyensinh.sota.edu.vn/" />
         <link />
         <title>
-          TRƯỜNG ĐẠI HỌC SOTA, CỔNG THÔNG TIN PHÒNG ĐÀO TẠO
+          TRƯỜNG ĐẠI HỌC SOTAUNI, CỔNG THÔNG TIN PHÒNG ĐÀO TẠO
         </title>
         <meta
           name="Description"
-          content="TRƯỜNG ĐẠI HỌC SOTA, CỔNG THÔNG TIN PHÒNG ĐÀO TẠO"
+          content="TRƯỜNG ĐẠI HỌC SOTAUNI, CỔNG THÔNG TIN PHÒNG ĐÀO TẠO"
         />
         <meta name="theme-color" content="#006AE9" />
         <link
@@ -54,7 +54,7 @@ export default function Layout({ children, home }) {
         />
         <meta
           name="description"
-          content="TRƯỜNG ĐẠI HỌC SOTA CỔNG THÔNG TIN ĐÀO TẠO"
+          content="TRƯỜNG ĐẠI HỌC SOTAUNI CỔNG THÔNG TIN ĐÀO TẠO"
         />
         <meta property="og:image" content={logo} />
         <meta name="og:title" content={siteTitle} />

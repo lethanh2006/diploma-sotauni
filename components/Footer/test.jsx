@@ -25,7 +25,7 @@ const GlobalFooter = () => (
             />
             <div>
               <div style={{ fontSize: '18px', fontWeight: '500' }}>
-                Trường Đại học Sota
+                Trường Đại học SotaUni
               </div>
               <div style={{ fontSize: '22px', fontWeight: 'bold', textTransform: 'uppercase', marginTop: '5px' }}>
                 Hệ thống tra cứu văn bằng chứng chỉ SotaUni
@@ -114,7 +114,7 @@ const GlobalFooter = () => (
         {/* NOTE: SECTION 4 - Copyright */}
         <Row style={{ paddingTop: '20px' }}>
           <Col span={24} style={{ textAlign: "center", color: "rgba(255,255,255,0.6)", fontSize: '13px' }}>
-            © Copyright 2026 Sota University, All rights reserved ® Trường Đại học Sota giữ bản quyền nội dung trên website này
+            © Copyright 2026 Sota University, All rights reserved ® Trường Đại học SotaUni giữ bản quyền nội dung trên website này
           </Col>
         </Row>
 

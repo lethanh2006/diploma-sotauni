@@ -11,28 +11,28 @@ export default ({ Component, pageProps }) => (
     <Layout>
       <Modal />
       <DefaultSeo
-        title="TRƯỜNG ĐẠI HỌC SOTA CỔNG THÔNG TIN ĐÀO TẠO"
-        description="Trang Web cung cấp thông tin về Trường Đại học Sota"
+        title="TRƯỜNG ĐẠI HỌC SOTAUNI CỔNG THÔNG TIN ĐÀO TẠO"
+        description="Trang Web cung cấp thông tin về Trường Đại học SotaUni"
         openGraph={{
           type: 'website',
           locale: 'vi_VN',
           url: 'https://tuyensinhsota.aisenote.com/',
-          site_name: 'TRƯỜNG ĐẠI HỌC SOTA CỔNG THÔNG TIN ĐÀO TẠO',
+          site_name: 'TRƯỜNG ĐẠI HỌC SOTAUNI CỔNG THÔNG TIN ĐÀO TẠO',
           images: [
             {
               url: 'https://portal.ptit.edu.vn/wp-content/uploads/2019/01/1-10.jpg',
               width: 800,
               height: 600,
               alt: 'Banner',
-              },
-            ],
-          }}
-          twitter={{
-            handle: '@handle',
-            site: '@site',
-            cardType: 'summary_large_image',
-          }}
-        />
+            },
+          ],
+        }}
+        twitter={{
+          handle: '@handle',
+          site: '@site',
+          cardType: 'summary_large_image',
+        }}
+      />
       <Component {...pageProps} />
     </Layout>
   </LanguageProvider>

@@ -516,8 +516,8 @@ const Navbar = ({ navbarStyle, logoStyle, button, row, menuWrapper }) => {
                 <a style={{ display: "flex", alignItems: "center" }}>
                   <Image
                     style={{
-                      width: "82px",
-                      height: "100px",
+                      width: "66px",
+                      height: "80px",
                       objectFit: "contain",
                     }}
                     src={LogoImage}

@@ -1,5 +1,5 @@
 module.exports = {
-  academy_name: "Trường Đại học Sota",
+  academy_name: "Trường Đại học SotaUni",
   system_title: "Hệ thống tra cứu văn bằng chứng chỉ",
   phone_label: "Số điện thoại liên hệ",
   email_label: "Email liên hệ",
@@ -7,12 +7,12 @@ module.exports = {
   hq_addr: "122 Hoàng Quốc Việt, P. Nghĩa Đô, Hà Nội",
   hn_campus_label: "Cơ sở đào tạo tại Hà Nội",
   hn_campus_addr: "96 Trần Phú, P. Hà Đông, Hà Nội",
-  hcm_hq_label: "Trường Đại học Sota tại TP. Hồ Chí Minh",
+  hcm_hq_label: "Trường Đại học SotaUni tại TP. Hồ Chí Minh",
   hcm_hq_addr: "11 Nguyễn Đình Chiểu, P. Sài Gòn, TP Hồ Chí Minh",
   hcm_campus_label: "Cơ sở đào tạo tại TP Hồ Chí Minh",
   hcm_campus_addr: "97 Man Thiện, P. Tăng Nhơn Phú, TP Hồ Chí Minh",
   quick_links: "Đường dẫn liên kết",
-  copyright: "Sota University, All rights reserved ® Trường Đại học Sota giữ bản quyền nội dung trên website này",
+  copyright: "Sota University, All rights reserved ® Trường Đại học SotaUni giữ bản quyền nội dung trên website này",
   ptit_portal: "Cổng thông tin điện tử SotaUni",
-  ptit_portal_full: "Cổng thông tin điện tử Trường Đại học Sota"
+  ptit_portal_full: "Cổng thông tin điện tử Trường Đại học SotaUni"
 };
